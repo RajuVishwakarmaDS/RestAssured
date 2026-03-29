@@ -1,0 +1,5 @@
+{
+    "responseStatus": "EXCEPTION",
+    "responseMessage": "I/O error on POST request for \"https://qaauth1.vaultdev.com/auth/api\": PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed; nested exception is javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed",
+    "errorType": "GENERAL"
+}

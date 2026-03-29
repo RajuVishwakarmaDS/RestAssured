@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlatformMobile_Platform_Server>
+    <users>
+        <user>
+            <name>default</name>
+            <username>automation_docuser@arielqadom1.com</username>
+            <password>Welcome1</password>
+        </user>
+
+        <user>
+            <name>automation_admin</name>
+            <username>automation_admin@arielqadom1.com</username>
+            <password>Welcome1</password>
+        </user>
+    </users>
+</PlatformMobile_Platform_Server>
